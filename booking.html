@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sahulat - Book Your Service</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-house-door-fill"></i>
+                Sahulat
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="providers.html">Providers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Profile</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="booking.html">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mybookings.html">My Bookings</a>
+                    </li>
+
+                </ul>
+
+                <a href="login.html" class="login-btn">Login</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- BOOKING SECTION -->
+
+    <section class="page-section">
+
+        <div class="container">
+
+            <h2 class="page-heading">Book Your Service</h2>
+
+            <p class="page-description">
+                Fill in the form to book your service.
+            </p>
+
+            <div class="booking-card">
+
+                <form>
+
+                    <div class="row">
+
+                        <!-- NAME -->
+
+                        <div class="col-md-6">
+
+                            <label>Your Name *</label>
+                            <input type="text" placeholder="Enter your name" required>
+
+                        </div>
+
+                        <!-- PHONE -->
+
+                        <div class="col-md-6">
+
+                            <label>Phone Number *</label>
+                            <input type="tel" placeholder="03XX XXXXXXX" required>
+
+                        </div>
+
+                        <!-- EMAIL -->
+
+                        <div class="col-md-6">
+
+                            <label>Email *</label>
+                            <input type="email" placeholder="Enter your email" required>
+
+                        </div>
+
+                        <!-- SERVICE -->
+
+                        <div class="col-md-6">
+
+                            <label>Choose Service *</label>
+
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option>Plumber</option>
+                                <option>Electrician</option>
+                                <option>AC Technician</option>
+                                <option>Cleaner</option>
+                            </select>
+
+                        </div>
+
+                        <!-- PROVIDER -->
+
+                        <div class="col-md-6">
+
+                            <label>Select Provider *</label>
+
+                            <select required>
+                                <option value="">Choose Provider</option>
+                                <option>Ali Ahmed</option>
+                                <option>Usman Khan</option>
+                                <option>Bilal Hussain</option>
+                            </select>
+
+                        </div>
+
+                        <!-- DATE -->
+
+                        <div class="col-md-6">
+
+                            <label>Select Date *</label>
+                            <input type="date" required>
+
+                        </div>
+
+                        <!-- TIME -->
+
+                        <div class="col-md-6">
+
+                            <label>Select Time *</label>
+
+                            <select required>
+                                <option value="">Select Time</option>
+                                <option>09:00 AM</option>
+                                <option>12:00 PM</option>
+                                <option>03:00 PM</option>
+                                <option>06:00 PM</option>
+                            </select>
+
+                        </div>
+
+                        <!-- ADDRESS -->
+
+                        <div class="col-md-6">
+
+                            <label>Address *</label>
+                            <input type="text" placeholder="Enter your address" required>
+
+                        </div>
+
+                        <!-- DETAILS -->
+
+                        <div class="col-12">
+
+                            <label>Additional Details</label>
+                            <textarea rows="3" placeholder="Any special instructions..."></textarea>
+
+                        </div>
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <div class="col-12 text-center">
+
+                            <button class="green-btn" type="submit">
+                                <i class="bi bi-calendar-check"></i>
+                                Confirm Booking
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <h5>Sahulat</h5>
+
+        <p>Making your everyday life easier.</p>
+
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
